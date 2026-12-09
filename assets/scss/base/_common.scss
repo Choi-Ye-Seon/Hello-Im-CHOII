@@ -16,6 +16,26 @@
     color: $color-black;
   }
 }
+.btn--primary{
+  display:flex;
+  align-items: center;
+  gap: 7px;
+    border: 2px solid rgba(255,255,255,0.6);
+    border-radius: 100px;
+    padding: 14px 30px 14px 36px;
+    font-size: 1em;
+    font-weight: 600;
+    text-align: center;
+    transform: translateZ(0);
+    will-change: transform;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+    /* font-family: 'PretendardVariable'; */
+    &:hover{
+      background-color: $color-white;
+      color: $color-black;
+      border-color: $color-white;
+    }
+}
 /* top btn */
 #toTop {
   display: none;

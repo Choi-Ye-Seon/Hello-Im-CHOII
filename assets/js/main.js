@@ -26,107 +26,84 @@ $(document).ready(function () {
   heroMotions();
 
 
-  // cursor pointer
-  let mediaQuery = window.matchMedia('(min-width: 768px)');
-
-  function cursorPointer(e) {
-    if (e.matches) {
-      // window 768px 이상
-      $(document).mousemove(function (e) {
-        const xVal = e.clientX;
-        const yVal = e.clientY;
-
-        gsap.to('#cursor', {
-          x: xVal,
-          y: yVal,
-          duration: 0.1
-        });
-      });
-
-      // a, button hover 시, pointer 효과
-      $('a, button').hover(
-        function () {
-          $('#cursor .ic-cursor').addClass('pointer');
-        },
-        function () {
-          $('#cursor .ic-cursor').removeClass('pointer');
-        }
-      );
-    } else {
-      // window 768px 미만
-      $(document).off('mousemove');
-      $('a, button').off('mouseenter mouseleave');
-    }
-  }
-  cursorPointer(mediaQuery);
-  mediaQuery.addEventListener('change', cursorPointer);
-
-
-
-  // top btn
-  $('#toTop').click(function () {
-    lenis.scrollTo(0, {
-      duration: 1
-    });
-  });
-
-  // top btn 노출 컨트롤
-  let toTop;
-  function toTopHandle() {
-    toTop = ScrollTrigger.create({
-      trigger: '#container',
-      start: '0% 0%',
-      endTrigger: '#footer',
-      end: '100% 100%',
-      // markers: true,
-      onUpdate: function (self) {
-        // console.log(self);
-        const direction = self.direction;
-        if (direction === 1) {
-          $('#toTop').removeClass('show');
-        } else {
-          $('#toTop').addClass('show');
-        }
-      },
-      onLeaveBack: function () {
-        $('#toTop').removeClass('show');
-      }
-    });
-  }
-  toTopHandle();
-  window.addEventListener('resize', function () {
-    toTop.refresh();
-  });
-
-
-  // Header btn-menu / toggleClass
-  $('#header .btn-menu').click(function () {
-    $('#header').toggleClass('active');
-    $('html').toggleClass('fixed');
-
-    if($("#header").hasClass('active')){
-      lenis.stop();
-    }else{
-      lenis.start();
+  // All Works Slider
+  // gsap.set(".sc-all-works .all-works-slider", {"--overlay-opacity": 0});
+  gsap.set(".sc-all-works .inner",{autoAlpha:0});
+  // gsap.set(".sc-all-works .inner > *",{autoAlpha:0});
+  gsap.set(".sc-all-works .all-works-slider .slide-container .slide-box:first-child", {xPercent:-10});
+  gsap.set(".sc-all-works .all-works-slider .slide-container .slide-box:nth-child(2)", {xPercent:6});
+  gsap.set(".sc-all-works .all-works-slider .slide-container .slide-box:nth-child(3)", {xPercent:-14});
+  const projectSlider = gsap.timeline({
+    scrollTrigger: {
+      trigger: ".sc-all-works",
+      start: "0% 100%",
+      end: "100% 0%",
+      scrub: 1,
+      // markers:true
     }
   });
+  projectSlider
+  .to(".sc-all-works .all-works-slider .slide-container .slide-box:first-child",{xPercent:-67},"move")
+  .to(".sc-all-works .all-works-slider .slide-container .slide-box:nth-child(2)",{xPercent:67},"move")
+  .to(".sc-all-works .all-works-slider .slide-container .slide-box:nth-child(3)",{xPercent:-62},"move");
 
-$('#header h1').click(function(){
-  if($("#header").hasClass('active')){
-    $("#header").removeClass('active');
-    lenis.start();
-  }
-});
+  const section = document.querySelector('.sc-all-works .text-box');
 
-  // nav click 이동
-  $('#header .link-menu').click(function () {
-    $('#header').removeClass('active');
-    $('html').removeClass('fixed');
-    lenis.start();
+  gsap.to(".sc-all-works .inner",{autoAlpha:1,
+    scrollTrigger:{
+      trigger: ".sc-all-works",
+      start: "0% 80%",
+      end: "100% 0%",
+      // scrub: 1,
+      // markers:true,
+      toggleActions: "play none none reverse",
+      onEnter:() => countAnimation(),
 
-    const navLink = $(this).data('target');
-    lenis.scrollTo(navLink);
+    }
   });
+        // 카운팅 스크립트
+        function countAnimation(){
+            if(!section) return;
+            section.querySelectorAll('.count').forEach(function(el){
+                const value = el.dataset.number;
+                if(!value) return;
+
+                el.innerHTML = '';
+
+                [...value].forEach(function(char){
+                    if(!/[0-9]/.test(char)){
+                        const symbol = document.createElement('span');
+                        symbol.className = 'symbol';
+                        symbol.textContent = char;
+                        el.appendChild(symbol);
+                        return;
+                    }
+
+                    const digit = document.createElement('span');
+                    digit.className = 'digit';
+
+                    const list = document.createElement('span');
+                    list.className = 'digit_list';
+
+                    for(let i = 0; i < 20; i++){
+                        const number = document.createElement('i');
+                        number.textContent = i % 10;
+                        list.appendChild(number);
+                    }
+
+                    digit.appendChild(list);
+                    el.appendChild(digit);
+
+                    requestAnimationFrame(function(){
+                        requestAnimationFrame(function(){
+                            list.style.transform = 'translateY(-' + (10 + Number(char)) + 'em)';
+                        });
+                    });
+                });
+            });
+        }
+
+
 
 
   // Latest Works (최근 프로젝트)

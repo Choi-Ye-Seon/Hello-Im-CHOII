@@ -12,12 +12,105 @@
   height: $header-height;
   padding: 0 4rem;
   z-index: 10;
+  @include desktop {
+    padding: 0 3rem;
+  }
+
   @include mobile-l {
     padding: 0 2rem;
   }
+  
   h1 {
     text-align: center;
     flex-shrink: 0;
+  }
+  // PC 메뉴
+  #pc_menu {
+    @include mobile-l {
+      display: none;
+    }
+    .menu-list {
+      display: flex;
+      gap: 84px;
+      @include tablet {
+        gap: 60px;
+      }
+    
+      .menu-item {
+        position: relative;
+        padding: 12px 0;
+        @include tablet {
+          padding: 8px 0;
+        }
+        
+        .link-menu {
+          position: relative;
+          display: flex;
+          align-items: center;
+          gap: 5px;
+          text-transform: uppercase;
+          letter-spacing: 2px;
+          font-size: 15px;
+          @include tablet {
+            font-size: 14px;
+          }
+          
+          > span.material-symbols-outlined {
+            opacity:0;
+            visibility: hidden;
+            font-size: 16px;
+            transform: rotate(90deg) translateY(2px);
+            transition: opacity 0.3s, visibility 0.3s;
+            @include tablet {
+              
+            }
+          }
+          &:hover > span.material-symbols-outlined {
+            opacity: 1;
+            visibility: visible;
+          }
+
+          svg {
+            flex-shrink: 0;
+            width: 16px;
+            height: 16px;
+          }
+        }
+        
+        .sub-menu {
+          position: absolute;
+          top:100%;
+          left: 50%;
+          transform: translateX(-50%);
+          background-color: rgba(255,255,255,0.1);
+          width: max-content;
+          padding: 8px;
+          backdrop-filter: blur(10px);
+          display: none;
+          
+          .link-menu {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 13px;
+            @include tablet {
+              font-size: 12px;
+            }
+            
+            
+          }
+        }
+      }
+    }
+  }
+
+
+  // 모바일메뉴
+  #m_menu { 
+    display: none;
+    @include mobile-l {
+      display: flex;
+    }
   }
   .btn-menu {
     display: flex;
