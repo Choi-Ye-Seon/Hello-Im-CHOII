@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko" class="fixed">
+<html lang="ko">
 
 <head>
     <meta charset="UTF-8">
@@ -18,8 +18,7 @@
     <link rel="stylesheet" href="./assets/css/style.css">
 
     <!-- jQuery CDN -->
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
-        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
 
     <!-- GSAP CDN -->
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
@@ -32,7 +31,6 @@
     <!-- Feather Icons CDN -->
     <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
 
-
     <!-- Split Type CDN -->
     <script src="https://unpkg.com/split-type"></script>
 
@@ -43,12 +41,11 @@
     <!-- Google icon -->
     <!-- <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_upward" /> -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,1,0" />
-
 </head>
 
 
 <body>
-    <!-- top btn -->
+    <!-- top btn [s]-->
     <div id="toTop">
         <span class="blind">맨 위로</span>
         <i class="ic-top">
@@ -60,8 +57,10 @@
             </svg>
         </i>
     </div>
+    <!-- top btn [e]-->
 
-    <!-- cursor -->
+
+    <!-- cursor : 썸네일 미리보기 -->
     <div id="cursor">
         <i class="ic-cursor"></i>
         <div class="img-box">
@@ -80,23 +79,12 @@
             <div class="img namdo">
                 <img src="./assets/images/namdo.png" alt="남도장터">
             </div>
-            <!-- <div class="img event">
-                <img src="./assets/images/invitation.png" alt="이벤트홈페이지">
-            </div>
-            <div class="img wedding">
-                <img src="./assets/images/wedding.png" alt="웨딩홈페이지">
-            </div>
-            <div class="img obituary">
-                <img src="./assets/images/bugo.png" alt="상조홈페이지">
-            </div> -->
         </div>
     </div>
 
-
-
-
+    <!-- header -->
     <header id="header">
-        <h1><a href="index.html">Hello, I'm <br>CHOII</a></h1>
+        <h1><a href="index.html">[Hello, I'm CHOII]</a></h1>
         
         <!-- PC 메뉴 [s] -->
         <nav id="pc_menu">
@@ -169,7 +157,7 @@
     </header>
 
     <main id="container">
-        <!-- Hero -->
+        <!-- Hero [s]-->
         <section class="sc-hero" id="home">
             <h2 class="blind">최예선_웹퍼블리셔 포트폴리오</h2>
             <div class="title-box">
@@ -189,24 +177,31 @@
                 </video>
             </div>
         </section>
-        <!-- // Hero -->
+        <!-- Hero [e] -->
 
-        <!-- 작업물 전체보기 슬라이드 -->
+        <!-- Projects slide [s] -->
         <section class="sc-all-works" id="all-works">
             <div class="sticky-container">
                 <div class="sticky-wrapper">
                     <div class="inner text-box">
-                        <h2><strong><span class="count" data-number="60">60</span>+</strong>
+                        <h2><strong><span class="count" data-number="80">80</span>+</strong>
                             PROJECTS
                         </h2>
                         <p class="desc">A WORLD BUILT THROUGH EXPERIENCE
-                            <span class="ko">다양한 업종의 웹사이트 제작부터 반응형 구현과 인터랙션까지, 여러 프로젝트를 경험했습니다.</span>
+                            <span class="ko">웹 템플릿 제작과 고객사 맞춤형 웹사이트 구축을 담당하며, 
+                                다양한 디자인을 웹으로 구현하고 프로젝트별 요구사항에 맞춰 UI와 인터랙션을 개선했습니다.</span>
                         </p>
                     </div>
                     <div class="all-works-slider">
                         <div class="slide-container">
                             <ul class="slide-box">
                                 <li class="slide-item"><img src="./assets/images/project-naver.jpg" alt="네이버"></li>
+                                <li class="slide-item"><img src="./assets/images/project-tem-co1172.jpg" alt="기업홈페이지 템플릿"></li>
+                                <li class="slide-item"><img src="./assets/images/project-tem-co1170_2.jpg" alt="기업홈페이지 템플릿"></li>
+                                <li class="slide-item"><img src="./assets/images/project-tem-co1164.jpg" alt="기업홈페이지 템플릿"></li>
+                                <li class="slide-item"><img src="./assets/images/project-tem-co1163.jpg" alt="기업홈페이지 템플릿"></li>
+                                <li class="slide-item"><img src="./assets/images/project-tem-co1160.jpg" alt="기업홈페이지 템플릿"></li>
+                                <li class="slide-item"><img src="./assets/images/project-tem-associate1016.jpg" alt="기업홈페이지 템플릿"></li>
                                 <li class="slide-item"><img src="./assets/images/project-enterprise.jpg" alt="엔터프라이즈 블록체인"></li>
                                 <li class="slide-item"><img src="./assets/images/project-tida.png" alt="TIDA문구"></li>
                                 <li class="slide-item"><img src="./assets/images/project-kukka.png" alt="Kukka"></li>
@@ -237,498 +232,381 @@
                 </div>
             </div>
         </section>
-        <!-- // 작업물 전체보기 슬라이드 -->
+        <!-- Projects slide [e] -->
 
-
-
-        <!-- Works -->
+        <!-- Projects [s] -->
         <section class="sc-works" id="works">
             <div class="inner">
-                <!-- 최근 작업물 -->
-                <div class="latest-works">
-                    <div class="group-title">
-                        <div class="title-box">
-                            <span class="period">WORK EXPERIENCE</span>
-                            <h2>Projects</h2>
-                        </div>
-                    </div>
-                    <div class="project-list">
-                        <!-- 그린팜 -->
-                        <div class="project-item">
-                            <img src="./assets/images/project-greenfarm.jpg" alt="그린팜" class="thumb">
-                            <div class="info-box">
-                                <h3 class="project-name">Green Farm</h3>
-                                <p class="project-desc">GSAP 기반 스크롤 인터랙션으로 기업의 정체성과 콘텐츠 흐름을 구현한 프로젝트</p>
-                                <p class="project-tag">
-                                    <span>#GSAP</span>
-                                    <span>#ScrollTrigger</span>
-                                    <span>#matchMedia</span>
-                                    <span>#인터랙션 직접 설계</span>
-                                    <span>#퍼블리싱 100%</span>
-                                </p>
-                                <div class="link-box">
-                                    <a href="https://www.g-art.co.kr/" target="_blank"
-                                        class="link-view">View Project</a>
-                                    <!-- <a href="https://velog.io/@choii_ii/%EC%BD%94%EB%93%9C%EA%B8%B0%EB%A1%9D-%EB%84%A4%EC%9D%B4%EB%B2%84-%ED%81%B4%EB%A1%A0%EC%BD%94%EB%94%A9"
-                                        target="_blank" class="link-view">Code Review</a> -->
+                <!-- 최근 프로젝트 -->
+                <article class="latest-work">
+                    <div class="group-title">PROJECTS</div>
+                    <ul class="work-list" id="wk">
+                        <li>
+                            <a class="card" href="#" style="--i:0;width:86%">
+                                <div class="top">
+                                    <h3>Bare Bones Collective</h3>
+                                    <p>Surf’s up</p>
                                 </div>
-                            </div>
-                        </div>
-                        <!-- // 그린팜 -->
-
-                        <!-- 프론트레인지 -->
-                        <div class="project-item">
-                            <img src="./assets/images/project-frontrange.jpg" alt="프론트레인지" class="thumb">
-                            <div class="info-box">
-                                <h3 class="project-name">Front Range</h3>
-                                <p class="project-desc">데이터 기반 콘텐츠 분기와 카운팅 및 차트 애니메이션을 구현한 프로젝트</p>
-                                <p class="project-tag">
-                                    <span>#데이터 기반 애니메이션</span>
-                                    <span>#카운팅 인터랙션</span>
-                                    <span>#차트 애니메이션</span>
-                                    <span>#matchMedia</span>
-                                    <span>#퍼블리싱 100%</span>
-                                </p>
-                                <div class="link-box">
-                                    <a href="https://www.frontrange.co.kr/" target="_blank"
-                                        class="link-view">View Project</a>
-                                    <!-- <a href="https://velog.io/@choii_ii/%EC%BD%94%EB%93%9C%EA%B8%B0%EB%A1%9D-%ED%8B%B0%EB%8B%A4%EB%AC%B8%EA%B5%AC%EC%A0%90-%EC%B9%B4%ED%8E%9824"
-                                        target="_blank" class="link-view">Code Review</a> -->
+                                <div class="img">
+                                    <div class="thumb" style="background:#0aa6a0;aspect-ratio:1/1"></div>
+                                    <span class="year">2025</span>
                                 </div>
-                            </div>
-                        </div>
-                        <!-- // 프론트레인지 -->
-
-                        <!-- 한길세무그룹 -->
-                        <div class="project-item">
-                            <img src="./assets/images/project-hangil.jpg" alt="한길세무그룹" class="thumb">
-                            <div class="info-box">
-                                <h3 class="project-name">HANGIL TAX GROUP</h3>
-                                <p class="project-desc">공통 모듈과 데이터 배열을 활용해 유지보수 효율을 높인 프로젝트</p>
-                                <p class="project-tag">
-                                    <span>#공통 모듈</span>
-                                    <span>#배열 데이터</span>
-                                    <span>#SVG차트구현</span>
-                                    <span>#유지보수 효율화</span>
-                                    <span>#퍼블리싱 100%</span>
-                                </p>
-                                <div class="link-box">
-                                    <a href="https://www.hangiltax.co.kr/" target="_blank" class="link-view">View
-                                        Project</a>
-                                    <!-- <a href="https://velog.io/@choii_ii/%EC%BD%94%EB%93%9C%EA%B8%B0%EB%A1%9D-%EA%BE%B8%EA%B9%8C-%ED%81%B4%EB%A1%A0%EC%BD%94%EB%94%A9-%EC%B9%B4%ED%8E%9824%EB%B0%98%EC%9D%91%ED%98%95"
-                                        target="_blank" class="link-view">Code Review</a> -->
+                                <div class="caption">
+                                    <span>Design / Development</span>
+                                    <span>View ↗</span>
                                 </div>
-                            </div>
-                        </div>
-                        <!-- // 한길세무그룹 -->
-
-                        <!-- 빌려볼카 (작업 내용 설명을 조금 더...기깔나게 수정 필요할듯)-->
-                        <div class="project-item">
-                            <img src="./assets/images/project-bolcar.jpg" alt="빌려볼카" class="thumb">
-                            <div class="info-box">
-                                <h3 class="project-name">BOLCAR</h3>
-                                <p class="project-desc">콘텐츠 탐색 구조 개선을 제안하고 관리자 편의 UI를 구현한 프로젝트</p>
-                                <p class="project-tag">
-                                    <span>#UI·UX 개선</span>
-                                    <span>#탭 인터페이스</span>
-                                    <span>#관리자 전용 UI</span>
-                                    <span>#사용성 개선</span>
-                                    <span>#퍼블리싱 100%</span>
-                                </p>
-                                <div class="link-box">
-                                    <a href="https://www.rentalbolcar.co.kr/" target="_blank"
-                                        class="link-view">View Project</a>
-                                    <!-- <a href="https://velog.io/@choii_ii/%EC%BD%94%EB%93%9C%EA%B8%B0%EB%A1%9D-%EC%97%94%ED%84%B0%ED%94%84%EB%9D%BC%EC%9D%B4%EC%A6%88%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8-%ED%81%B4%EB%A1%A0%EC%BD%94%EB%94%A9"
-                                        target="_blank" class="link-view">Code Review</a> -->
+                            </a>
+                        </li>
+                        <li>
+                            <a class="card" href="#" style="--i:2;width:100%">
+                                <div class="top">
+                                    <h3>Anomaly Brands</h3>
+                                    <p>Web archive 2025</p>
                                 </div>
-                            </div>
-                        </div>
-                        <!-- // 빌려볼카 -->
-                         
-                        <!-- 목포더조은내과-->
-                        <div class="project-item">
-                            <img src="./assets/images/project-mokpo.jpg" alt="목포더조은내과" class="thumb">
-                            <div class="info-box">
-                                <h3 class="project-name">MOKPO THE JOEUN CLINIC</h3>
-                                <p class="project-desc">웹 접근성을 고려한 마크업과 공통 CSS를 활용해 다수의 서브페이지를 일관성 있게 제작하고, 유지보수 효율을 높인 프로젝트.</p>
-                                <p class="project-tag">
-                                    <span>#웹 접근성</span>
-                                    <span>#공통 CSS</span>
-                                    <span>#유지보수 효율화</span>
-                                    <span>#서브페이지 퍼블리싱 100%</span>
-                                </p>
-                                <div class="link-box">
-                                    <a href="https://www.xn--vb0bn4euvcr8kqmqdvb761b.com/" target="_blank"
-                                        class="link-view">View Project</a>
-                                    <!-- <a href="https://velog.io/@choii_ii/%EC%BD%94%EB%93%9C%EA%B8%B0%EB%A1%9D-%EC%97%94%ED%84%B0%ED%94%84%EB%9D%BC%EC%9D%B4%EC%A6%88%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8-%ED%81%B4%EB%A1%A0%EC%BD%94%EB%94%A9"
-                                        target="_blank" class="link-view">Code Review</a> -->
+                                <div class="img">
+                                    <div class="thumb" style="background:#111;aspect-ratio:3/2"></div>
+                                    <span class="year">2025</span>
                                 </div>
-                            </div>
-                        </div>
-                        <!-- // 목포더조은내과 -->
-
-                        <!-- 메이크 24 -->
-                        <div class="project-item">
-                            <img src="./assets/images/project-make24.jpg" alt="MAKE 24" class="thumb">
-                            <div class="info-box">
-                                <h3 class="project-name">MAKE 24</h3>
-                                <p class="project-desc">SEO·AEO 노출을 고려한 콘텐츠 개선과 인터랙션 기획 및 구현을 진행한 프로젝트</p>
-                                <p class="project-tag">
-                                    <span>#SEO·AEO</span>
-                                    <span>#인터랙션기획</span>
-                                    <span>#스크롤애니메이션</span>
-                                    <span>#퍼블리싱 100%</span>
-                                </p>
-                                <div class="link-box">
-                                    <a href="https://hos.make24.kr/" target="_blank"
-                                        class="link-view">View Project</a>
-                                    <!-- <a href="https://velog.io/@choii_ii/%EC%BD%94%EB%93%9C%EA%B8%B0%EB%A1%9D-HF-11-%ED%81%B4%EB%A1%A0%EC%BD%94%EB%94%A9"
-                                        target="_blank" class="link-view">Code Review</a> -->
+                                <div class="caption">
+                                    <span>Development</span>
+                                    <span>View ↗</span>
                                 </div>
-                            </div>
-                        </div>
-                        <!-- // 메이크 24 -->
-
-                        <!-- ASSOCIATE 1016 -->
-                        <div class="project-item">
-                            <img src="./assets/images/project-tem-associate1016.jpg" alt="ASSOCIATE 1016" class="thumb">
-                            <div class="info-box">
-                                <h3 class="project-name">ASSOCIATE 1016</h3>
-                                <p class="project-desc">기존 게시판 디자인에 마우스 커서를 따라 움직이는 썸네일 인터랙션을 제안하고, 예술 분야의 특성을 반영한 시각적 경험으로 개선한 프로젝트</p>
-                                <p class="project-tag">
-                                    <span>#디자인템플릿</span>
-                                    <span>#GRID시스템</span>
-                                    <span>#반응형최적화</span>
-                                    <span>#마우스인터랙션</span>
-                                    <span>#메인 퍼블리싱 100%</span>
-                                </p>
-                                <div class="link-box">
-                                    <a href="https://www.designkits.co.kr/viewer/associate1016-res" target="_blank"
-                                        class="link-view">View Project</a>
-                                    <!-- <a href="https://velog.io/@choii_ii/%EC%BD%94%EB%93%9C%EA%B8%B0%EB%A1%9D-Heavn-One-%ED%81%B4%EB%A1%A0%EC%BD%94%EB%94%A9"
-                                        target="_blank" class="link-view">Code Review</a> -->
+                            </a>
+                        </li>
+                        <li>
+                            <a class="card" href="#" style="--i:4;width:78%">
+                                <div class="top">
+                                    <h3>Kulfi Collective</h3>
+                                    <p>Stories that shape culture</p>
                                 </div>
-                            </div>
-                        </div>
-                        <!-- // ASSOCIATE 1016 -->
-
-                        <!-- CO1170 -->
-                        <div class="project-item">
-                            <img src="./assets/images/project-tem-co1170_2.jpg" alt="koffiracha hot sauce" class="thumb">
-                            <div class="info-box">
-                                <h3 class="project-name">BUSINESS TEMPLATE</h3>
-                                <p class="project-desc">다양한 스크롤 인터랙션과 콘텐츠 구조 개선을 통해 동적인 화면 흐름을 구현하고, 숫자 카운팅 효과를 룰렛형 애니메이션으로 표현한 프로젝트</p>
-                                <p class="project-tag">
-                                    <span>#GSAP</span>
-                                    <span>#가로스크롤</span>
-                                    <span>#콘텐츠구조화</span>
-                                    <span>#카운팅애니메이션</span>
-                                    <span>#메인 퍼블리싱 100%</span>
-                                </p>
-                                <div class="link-box">
-                                    <a href="https://www.designkits.co.kr/viewer/co1170-res" target="_blank"
-                                        class="link-view">View Project</a>
-                                    <!-- <a href="https://velog.io/@choii_ii/%EC%BD%94%EB%93%9C%EA%B8%B0%EB%A1%9D-Koffiracha-Hot-Sauce-%ED%81%B4%EB%A1%A0%EC%BD%94%EB%94%A9-%EB%B0%98%EC%9D%91%ED%98%95"
-                                        target="_blank" class="link-view">Code Review</a> -->
+                                <div class="img">
+                                    <div class="thumb" style="background:#7a3fd1;aspect-ratio:4/3"></div>
+                                    <span class="year">2023</span>
                                 </div>
-                            </div>
-                        </div>
-                        <!-- // CO1170 -->
-                        <!-- CO1172 -->
-                        <div class="project-item">
-                            <img src="./assets/images/project-tem-co1172.jpg" alt="koffiracha hot sauce" class="thumb">
-                            <div class="info-box">
-                                <h3 class="project-name">BUSINESS TEMPLATE</h3>
-                                <p class="project-desc">AI 프롬프트를 활용해 업무 자동화 과정을 표현한 메인 비주얼 애니메이션과 SVG 그래픽 요소를 제작한 프로젝트</p>
-                                <p class="project-tag">
-                                    <span>#AI활용</span>
-                                    <span>#SVG그래픽</span>
-                                    <span>#GSAP</span>
-                                    <span>#스크롤애니메이션</span>
-                                    <span>#메인 퍼블리싱 100%</span>
-                                </p>
-                                <div class="link-box">
-                                    <a href="https://www.designkits.co.kr/viewer/co1172-res" target="_blank"
-                                        class="link-view">View Project</a>
-                                    <a href="https://velog.io/@choii_ii/%EC%BD%94%EB%93%9C%EA%B8%B0%EB%A1%9D-Koffiracha-Hot-Sauce-%ED%81%B4%EB%A1%A0%EC%BD%94%EB%94%A9-%EB%B0%98%EC%9D%91%ED%98%95"
-                                        target="_blank" class="link-view">Code Review</a>
+                                <div class="caption">
+                                    <span>Development</span>
+                                    <span>View ↗</span>
                                 </div>
-                            </div>
-                        </div>
-                        <!-- // CO1172 -->
-                        <!-- CO1164 -->
-                        <div class="project-item">
-                            <img src="./assets/images/project-tem-co1164.jpg" alt="koffiracha hot sauce" class="thumb">
-                            <div class="info-box">
-                                <h3 class="project-name">VISUAL BUSINESS TEMPLATE</h3>
-                                <p class="project-desc">세련된 디자인 시안을 바탕으로 스크롤 인터랙션과 가로형 콘텐츠 레이아웃을 적용해 시각적 완성도와 사용자 경험을 높인 프로젝트</p>
-                                <p class="project-tag">
-                                    <span>#GSAP</span>
-                                    <span>#ScrollTrigger</span>
-                                    <span>#메인 퍼블리싱 100%</span>
-                                </p>
-                                <div class="link-box">
-                                    <a href="https://www.designkits.co.kr/viewer/co1164-res" target="_blank"
-                                        class="link-view">View Project</a>
-                                    <!-- <a href="https://velog.io/@choii_ii/%EC%BD%94%EB%93%9C%EA%B8%B0%EB%A1%9D-Koffiracha-Hot-Sauce-%ED%81%B4%EB%A1%A0%EC%BD%94%EB%94%A9-%EB%B0%98%EC%9D%91%ED%98%95"
-                                        target="_blank" class="link-view">Code Review</a> -->
+                            </a>
+                        </li>
+                        <li>
+                            <a class="card" href="#" style="--i:4;width:78%">
+                                <div class="top">
+                                    <h3>Kulfi Collective</h3>
+                                    <p>Stories that shape culture</p>
                                 </div>
-                            </div>
-                        </div>
-                        <!-- // CO1164 -->
-                        <!-- CO1160 -->
-                        <div class="project-item">
-                            <img src="./assets/images/project-tem-co1160.jpg" alt="koffiracha hot sauce" class="thumb">
-                            <div class="info-box">
-                                <h3 class="project-name">VISUAL BUSINESS TEMPLATE</h3>
-                                <p class="project-desc">세련된 디자인 시안을 바탕으로 스크롤 인터랙션과 가로형 콘텐츠 레이아웃을 적용해 시각적 완성도와 사용자 경험을 높인 프로젝트</p>
-                                <p class="project-tag">
-                                    <span>#GSAP</span>
-                                    <span>#ScrollTrigger</span>
-                                    <span>#메인 퍼블리싱 100%</span>
-                                </p>
-                                <div class="link-box">
-                                    <a href="https://www.designkits.co.kr/viewer/co1160-res" target="_blank"
-                                        class="link-view">View Project</a>
-                                    <!-- <a href="https://velog.io/@choii_ii/%EC%BD%94%EB%93%9C%EA%B8%B0%EB%A1%9D-Koffiracha-Hot-Sauce-%ED%81%B4%EB%A1%A0%EC%BD%94%EB%94%A9-%EB%B0%98%EC%9D%91%ED%98%95"
-                                        target="_blank" class="link-view">Code Review</a> -->
+                                <div class="img">
+                                    <div class="thumb" style="background:#7a3fd1;aspect-ratio:4/3"></div>
+                                    <span class="year">2023</span>
                                 </div>
-                            </div>
-                        </div>
-                        <!-- // CO1160 -->
-                    </div>
-                    <a href="" class="btn--primary">최근 프로젝트 더보기<span class="material-symbols-outlined">arrow_right_alt</span></a>
-                </div>
+                                <div class="caption">
+                                    <span>Development</span>
+                                    <span>View ↗</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="card" href="#" style="--i:4;width:78%">
+                                <div class="top">
+                                    <h3>Kulfi Collective</h3>
+                                    <p>Stories that shape culture</p>
+                                </div>
+                                <div class="img">
+                                    <div class="thumb" style="background:#7a3fd1;aspect-ratio:4/3"></div>
+                                    <span class="year">2023</span>
+                                </div>
+                                <div class="caption">
+                                    <span>Development</span>
+                                    <span>View ↗</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="card" href="#" style="--i:4;width:78%">
+                                <div class="top">
+                                    <h3>Kulfi Collective</h3>
+                                    <p>Stories that shape culture</p>
+                                </div>
+                                <div class="img">
+                                    <div class="thumb" style="background:#7a3fd1;aspect-ratio:4/3"></div>
+                                    <span class="year">2023</span>
+                                </div>
+                                <div class="caption">
+                                    <span>Development</span>
+                                    <span>View ↗</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="card" href="#" style="--i:4;width:78%">
+                                <div class="top">
+                                    <h3>Kulfi Collective</h3>
+                                    <p>Stories that shape culture</p>
+                                </div>
+                                <div class="img">
+                                    <div class="thumb" style="background:#7a3fd1;aspect-ratio:4/3"></div>
+                                    <span class="year">2023</span>
+                                </div>
+                                <div class="caption">
+                                    <span>Development</span>
+                                    <span>View ↗</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="card" href="#" style="--i:4;width:78%">
+                                <div class="top">
+                                    <h3>Kulfi Collective</h3>
+                                    <p>Stories that shape culture</p>
+                                </div>
+                                <div class="img">
+                                    <div class="thumb" style="background:#7a3fd1;aspect-ratio:4/3"></div>
+                                    <span class="year">2023</span>
+                                </div>
+                                <div class="caption">
+                                    <span>Development</span>
+                                    <span>View ↗</span>
+                                </div>
+                            </a>
+                        </li>
+                        
+                    </ul>
+                </article>
                 <!-- // 최근 프로젝트 -->
 
                 <!-- 실무 프로젝트 -->
                 <div class="career-works">
-                    <div class="group-title">
+                    <!-- <div class="group-title">
                         <div class="title-box">
                             <span class="period">2022~</span>
                             <h2>ARCHIVE</h2>
                         </div>
+                    </div> -->
+                    <div class="group-cont">
+                        <span class="fixed">[ARCHIVE SINCE 2022]</span>
+                        <ul class="project-list">
+                            <!-- KOFFIRACHA HOT SAUCE -->
+                            <li class="project-item">
+                                <a href="https://choi-ye-seon.github.io/Koffiracha-Hot-Sauce/" target="_blank" class="link-project" data-career=".koffiracha">
+                                    <div class="info-box">
+                                        <span class="project-name">KOFFIRACHA HOT SAUCE</span>
+                                        <span class="desc">Koffiracha Hot Sauce 웹사이트를 클론코딩하며 여러 장의 이미지를 최적화하여 로드하고 canvas로 랜더링하여 부드러운 애니메이션을 구현했습니다.</span>
+                                        <p class="project-tag">
+                                            <!-- <span>#반응형</span> -->
+                                            <span>#개인프로젝트</span>
+                                            <span>#GSAP</span>
+                                            <span>#Lottie</span>
+                                            <span>#Canvas</span>
+                                            <span>#matchMedia</span>
+                                            <span>#퍼블리싱 100%</span>
+                                        </p>
+                                    </div>
+                                </a>
+                            </li>
+                            <!-- HEAVN-ONE -->
+                            <li class="project-item">
+                                <a href="https://choi-ye-seon.github.io/Heavn-one/" target="_blank" class="link-project" data-career=".heavn-one">
+                                    <div class="info-box">
+                                        <span class="project-name">Heavn-One</span>
+                                        <span class="desc">Heavn-One 웹사이트를 클론코딩하며 Lottie 라이브러리를 활용해 JSON 기반의 이미지 시퀀스 애니메이션을 구현했습니다.</span>
+                                        <p class="project-tag">
+                                            <span>#개인프로젝트</span>
+                                            <span>#적응형</span>
+                                            <span>#GSAP</span>
+                                            <span>#Lottie</span>
+                                            <span>#jQuery</span>
+                                            <span>#퍼블리싱 100%</span>
+                                        </p>
+                                    </div>
+                                </a>
+                            </li>
+                            <!-- HF-11 -->
+                            <li class="project-item">
+                                <a href="https://choi-ye-seon.github.io/HF11/" target="_blank" class="link-project" data-career=".hf11">
+                                    <div class="info-box">
+                                        <span class="project-name">HF-11</span>
+                                        <span class="desc">HF-11 웹사이트를 클론코딩하며 반복문과 setTimeout 함수 등 바닐라 JS를 활용해 정교한 동적효과를 구현했습니다.</span>
+                                        <p class="project-tag">
+                                            <span>#개인프로젝트</span>
+                                            <span>#적응형</span>
+                                            <span>#GSAP</span>
+                                            <span>#바닐라JS</span>
+                                            <span>#jQuery</span>
+                                            <span>#퍼블리싱 100%</span>
+                                        </p>
+                                    </div>
+                                </a>
+                            </li>
+                            <!-- HF-11 -->
+                            <li class="project-item">
+                                <a href="https://choi-ye-seon.github.io/Enterprise-Blockchain/" target="_blank" class="link-project" data-career=".enterprise">
+                                    <div class="info-box">
+                                        <span class="project-name">Enterprise Blockchain</span>
+                                        <span class="desc">엔터프라이즈 블록체인 웹사이트를 클론코딩하며 GSAP의 ScrollTrigger를 활용해 다양한 전환효과를 구현했습니다.</span>
+                                        <p class="project-tag">
+                                            <span>#개인프로젝트</span>
+                                            <span>#적응형</span>
+                                            <span>#GSAP</span>
+                                            <span>#ScrollTrigger</span>
+                                            <span>#jQuery</span>
+                                            <span>#퍼블리싱 100%</span>
+                                        </p>
+                                    </div>
+                                </a>
+                            </li>
+                            <!-- 남도장터 -->
+                            <li class="project-item">
+                                <a href="https://jnmall.kr/" target="_blank" class="link-project" data-career=".namdo">
+                                    <div class="info-box">
+                                        <span class="project-name">Namdo Mall</span>
+                                        <span class="desc">
+                                            전라남도 지역경제 쇼핑몰 '남도장터' 리뉴얼 작업에서 메인 페이지와 고객센터 게시판의 맞춤 퍼블리싱을 담당했습니다. </span>
+                                        <p class="project-tag">
+                                            <span>#실무프로젝트</span>
+                                            <span>#남도장터</span>
+                                            <span>#적응형</span>
+                                            <span>#BOS솔루션기반</span>
+                                            <span>#메인·서브 페이지 퍼블리싱</span>
+                                        </p>
+                                    </div>
+                                </a>
+                            </li>
+                            <!-- 모바일 초대장 -->
+                            <!-- <li class="project-item">
+                                <a href="https://event01.bbiz.kr/" target="_blank" class="link-project"
+                                    data-career=".event">
+                                    <div class="info-box">
+                                        <span class="project-name">Event Homepage</span>
+                                        <span class="desc">
+                                            게시판 기반의 '모바일 초대장' 템플릿을 제작한 후, 초대장 기능에 특화된 홈페이지를 구축했습니다.
+                                        </span>
+                                        <p class="project-tag">
+                                            <span>#실무프로젝트</span>
+                                            <span>#모바일초대장</span>
+                                            <span>#적응형</span>
+                                            <span>#BOS솔루션기반</span>
+                                            <span>#기획+퍼블리싱 100%</span>
+                                        </p>
+                                    </div>
+                                </a>
+                            </li> -->
+                            <!-- 모바일 부고장 -->
+                            <!-- <li class="project-item">
+                                <a href="https://funeral01.bbiz.kr" target="_blank" class="link-project"
+                                    data-career=".obituary">
+                                    <div class="info-box">
+                                        <span class="project-name">Obituary Homepage</span>
+                                        <span class="desc">
+                                            게시판 기반의 '모바일 부고장' 템플릿을 제작한 후, 부고장 기능에 특화된 홈페이지를 구축했습니다.
+                                        </span>
+                                        <p class="project-tag">
+                                            <span>#실무프로젝트</span>
+                                            <span>#모바일부고장</span>
+                                            <span>#적응형</span>
+                                            <span>#BOS솔루션기반</span>
+                                            <span>#기획+퍼블리싱 100%</span>
+                                        </p>
+                                    </div>
+                                </a>
+                            </li> -->
+                            <!-- 모바일 청첩장 -->
+                            <!-- <li class="project-item">
+                                <a href="https://wedding01.bbiz.kr/" target="_blank" class="link-project"
+                                    data-career=".wedding">
+                                    <div class="info-box">
+                                        <span class="project-name">Wedding Homepage</span>
+                                        <span class="desc">
+                                            게시판 기반의 '모바일 청첩장' 템플릿을 제작한 후, 청첩장 기능에 특화된 홈페이지를 구축했습니다.
+                                        </span>
+                                        <p class="project-tag">
+                                            <span>#실무프로젝트</span>
+                                            <span>#모바일청첩장</span>
+                                            <span>#적응형</span>
+                                            <span>#BOS솔루션기반</span>
+                                            <span>#기획+퍼블리싱 100%</span>
+                                        </p>
+                                    </div>
+                                </a>
+                            </li> -->
+                            <!-- 병원 홈페이지 -->
+                            <!-- <li class="project-item">
+                                <a href="http://hospital10.bbiz.kr" target="_blank" class="link-project"
+                                    data-career=".hospital">
+                                    <div class="info-box">
+                                        <span class="project-name">HOSPITAL HOMEPAGE</span>
+                                        <span class="desc">
+                                            병원 템플릿은 간결하고 직관적인 마크업으로 사용자 편의를 극대화하며, 다양한 디바이스에서 일관된 사용자 경험을 제공합니다.
+                                        </span>
+                                        <p class="project-tag">
+                                            <span>#실무프로젝트</span>
+                                            <span>#병원템플릿</span>
+                                            <span>#적응형</span>
+                                            <span>#BOS솔루션기반</span>
+                                            <span>#퍼블리싱 100%</span>
+                                        </p>
+                                    </div>
+                                </a>
+                            </li> -->
+                            <!-- 분양 홈페이지 -->
+                            <!-- <li class="project-item">
+                                <a href="http://realestate10.bbiz.kr" target="_blank" class="link-project"
+                                    data-career=".estate">
+                                    <div class="info-box">
+                                        <span class="project-name">ESTATE HOMEPAGE</span>
+                                        <span class="desc">
+                                            부동산/분양 템플릿은 아이콘 사용을 지양하고 가상 요소로 최대한 구현하여, 색상과 크기를 자유롭게 수정할 수 있도록 사용 편의성을 높였습니다.
+                                        </span>
+                                        <p class="project-tag">
+                                            <span>#실무프로젝트</span>
+                                            <span>#분양양템플릿</span>
+                                            <span>#적응형</span>
+                                            <span>#BOS솔루션기반</span>
+                                            <span>#퍼블리싱 100%</span>
+                                        </p>
+                                    </div>
+                                </a>
+                            </li> -->
+                            <!-- butcher -->
+                            <!-- <li class="project-item">
+                                <a href="https://choi-ye-seon.github.io/butcher/" target="_blank" class="link-project"
+                                    data-career=".butcher">
+                                    <div class="info-box">
+                                        <span class="project-name">BUTCHER</span>
+                                        <span class="desc">
+                                            과도한 동적 요소와 복잡한 콘텐츠 배치로 인한 사용자 경험 저하 문제를 개선하고, 브랜드
+                                            아이덴티티를 효과적으로 전달하는 데 집중했습니다.
+                                        </span>
+                                        <p class="project-tag">
+                                            <span>#개인프로젝트</span>
+                                            <span>#정육프랜차이즈</span>
+                                            <span>#반응형</span>
+                                            <span>#퍼블리싱 100%</span>
+                                            <span>#바닐라JS</span>
+                                        </p>
+                                    </div>
+                                </a>
+                            </li> -->
+                            <!-- bos솔루션 -->
+                            <!-- <li class="project-item">
+                                <a href="https://choi-ye-seon.github.io/bos/" target="_blank" class="link-project"
+                                    data-career=".bos">
+                                    <div class="info-box">
+                                        <span class="project-name">BOS Solution</span>
+                                        <span class="desc">
+                                            리뉴얼 초기 버전에서 미흡했던 브랜드 가치를 강화하고, 적응형 웹의 한계를 극복하기 위해 반응형 웹으로 재구축했습니다.
+                                        </span>
+                                        <p class="project-tag">
+                                            <span>#개인프로젝트</span>
+                                            <span>#반응형</span>
+                                            <span>#메인리뉴얼</span>
+                                            <span>#기획 100%</span>
+                                            <span>#퍼블리싱 100%</span>
+                                        </p>
+                                    </div>
+                                </a>
+                            </li> -->
+                        </ul>
                     </div>
-                    <ul class="project-list">
-                        <!-- KOFFIRACHA HOT SAUCE -->
-                        <li class="project-item">
-                            <a href="https://choi-ye-seon.github.io/Koffiracha-Hot-Sauce/" target="_blank" class="link-project" data-career=".koffiracha">
-                                <div class="info-box">
-                                    <span class="project-name">KOFFIRACHA HOT SAUCE</span>
-                                    <span class="desc">Koffiracha Hot Sauce 웹사이트를 클론코딩하며 여러 장의 이미지를 최적화하여 로드하고 canvas로 랜더링하여 부드러운 애니메이션을 구현했습니다.</span>
-                                    <p class="project-tag">
-                                        <span>#반응형</span>
-                                        <span>#GSAP</span>
-                                        <span>#Lottie</span>
-                                        <span>#Canvas</span>
-                                        <span>#matchMedia</span>
-                                        <span>#퍼블리싱 100%</span>
-                                    </p>
-                                </div>
-                            </a>
-                        </li>
-                        <!-- HEAVN-ONE -->
-                        <li class="project-item">
-                            <a href="https://choi-ye-seon.github.io/Heavn-one/" target="_blank" class="link-project" data-career=".heavn-one">
-                                <div class="info-box">
-                                    <span class="project-name">Heavn-One</span>
-                                    <span class="desc">Heavn-One 웹사이트를 클론코딩하며 Lottie 라이브러리를 활용해 JSON 기반의 이미지 시퀀스 애니메이션을 구현했습니다.</span>
-                                    <p class="project-tag">
-                                        <span>#적응형</span>
-                                        <span>#GSAP</span>
-                                        <span>#Lottie</span>
-                                        <span>#jQuery</span>
-                                        <span>#퍼블리싱 100%</span>
-                                    </p>
-                                </div>
-                            </a>
-                        </li>
-                        <!-- HF-11 -->
-                        <li class="project-item">
-                            <a href="https://choi-ye-seon.github.io/HF11/" target="_blank" class="link-project" data-career=".hf11">
-                                <div class="info-box">
-                                    <span class="project-name">HF-11</span>
-                                    <span class="desc">HF-11 웹사이트를 클론코딩하며 반복문과 setTimeout 함수 등 바닐라 JS를 활용해 정교한 동적효과를 구현했습니다.</span>
-                                    <p class="project-tag">
-                                        <span>#적응형</span>
-                                        <span>#GSAP</span>
-                                        <span>#바닐라JS</span>
-                                        <span>#jQuery</span>
-                                        <span>#퍼블리싱 100%</span>
-                                    </p>
-                                </div>
-                            </a>
-                        </li>
-                        <!-- HF-11 -->
-                        <li class="project-item">
-                            <a href="https://choi-ye-seon.github.io/Enterprise-Blockchain/" target="_blank" class="link-project" data-career=".enterprise">
-                                <div class="info-box">
-                                    <span class="project-name">Enterprise Blockchain</span>
-                                    <span class="desc">엔터프라이즈 블록체인 웹사이트를 클론코딩하며 GSAP의 ScrollTrigger를 활용해 다양한 전환효과를 구현했습니다.</span>
-                                    <p class="project-tag">
-                                        <span>#적응형</span>
-                                        <span>#GSAP</span>
-                                        <span>#ScrollTrigger</span>
-                                        <span>#jQuery</span>
-                                        <span>#퍼블리싱 100%</span>
-                                    </p>
-                                </div>
-                            </a>
-                        </li>
-
-                        <!-- 남도장터 -->
-                        <li class="project-item">
-                            <a href="https://jnmall.kr/" target="_blank" class="link-project" data-career=".namdo">
-                                <div class="info-box">
-                                    <span class="project-name">Namdo Mall</span>
-                                    <span class="desc">
-                                        전라남도 지역경제 쇼핑몰 '남도장터' 리뉴얼 작업에서 메인 페이지와 고객센터 게시판의 맞춤 퍼블리싱을 담당했습니다. </span>
-                                    <p class="project-tag">
-                                        <span>#실무프로젝트</span>
-                                        <span>#남도장터</span>
-                                        <span>#적응형</span>
-                                        <span>#BOS솔루션기반</span>
-                                        <span>#퍼블리싱 100%</span>
-                                    </p>
-                                </div>
-                            </a>
-                        </li>
-
-                        <!-- 모바일 초대장 -->
-                        <!-- <li class="project-item">
-                            <a href="https://event01.bbiz.kr/" target="_blank" class="link-project"
-                                data-career=".event">
-                                <div class="info-box">
-                                    <span class="project-name">Event Homepage</span>
-                                    <span class="desc">
-                                        게시판 기반의 '모바일 초대장' 템플릿을 제작한 후, 초대장 기능에 특화된 홈페이지를 구축했습니다.
-                                    </span>
-                                    <p class="project-tag">
-                                        <span>#실무프로젝트</span>
-                                        <span>#모바일초대장</span>
-                                        <span>#적응형</span>
-                                        <span>#BOS솔루션기반</span>
-                                        <span>#기획+퍼블리싱 100%</span>
-                                    </p>
-                                </div>
-                            </a>
-                        </li> -->
-                        <!-- 모바일 부고장 -->
-                        <!-- <li class="project-item">
-                            <a href="https://funeral01.bbiz.kr" target="_blank" class="link-project"
-                                data-career=".obituary">
-                                <div class="info-box">
-                                    <span class="project-name">Obituary Homepage</span>
-                                    <span class="desc">
-                                        게시판 기반의 '모바일 부고장' 템플릿을 제작한 후, 부고장 기능에 특화된 홈페이지를 구축했습니다.
-                                    </span>
-                                    <p class="project-tag">
-                                        <span>#실무프로젝트</span>
-                                        <span>#모바일부고장</span>
-                                        <span>#적응형</span>
-                                        <span>#BOS솔루션기반</span>
-                                        <span>#기획+퍼블리싱 100%</span>
-                                    </p>
-                                </div>
-                            </a>
-                        </li> -->
-                        <!-- 모바일 청첩장 -->
-                        <!-- <li class="project-item">
-                            <a href="https://wedding01.bbiz.kr/" target="_blank" class="link-project"
-                                data-career=".wedding">
-                                <div class="info-box">
-                                    <span class="project-name">Wedding Homepage</span>
-                                    <span class="desc">
-                                        게시판 기반의 '모바일 청첩장' 템플릿을 제작한 후, 청첩장 기능에 특화된 홈페이지를 구축했습니다.
-                                    </span>
-                                    <p class="project-tag">
-                                        <span>#실무프로젝트</span>
-                                        <span>#모바일청첩장</span>
-                                        <span>#적응형</span>
-                                        <span>#BOS솔루션기반</span>
-                                        <span>#기획+퍼블리싱 100%</span>
-                                    </p>
-                                </div>
-                            </a>
-                        </li> -->
-                        <!-- 병원 홈페이지 -->
-                        <!-- <li class="project-item">
-                            <a href="http://hospital10.bbiz.kr" target="_blank" class="link-project"
-                                data-career=".hospital">
-                                <div class="info-box">
-                                    <span class="project-name">HOSPITAL HOMEPAGE</span>
-                                    <span class="desc">
-                                        병원 템플릿은 간결하고 직관적인 마크업으로 사용자 편의를 극대화하며, 다양한 디바이스에서 일관된 사용자 경험을 제공합니다.
-                                    </span>
-                                    <p class="project-tag">
-                                        <span>#실무프로젝트</span>
-                                        <span>#병원템플릿</span>
-                                        <span>#적응형</span>
-                                        <span>#BOS솔루션기반</span>
-                                        <span>#퍼블리싱 100%</span>
-                                    </p>
-                                </div>
-                            </a>
-                        </li> -->
-                        <!-- 분양 홈페이지 -->
-                        <!-- <li class="project-item">
-                            <a href="http://realestate10.bbiz.kr" target="_blank" class="link-project"
-                                data-career=".estate">
-                                <div class="info-box">
-                                    <span class="project-name">ESTATE HOMEPAGE</span>
-                                    <span class="desc">
-                                        부동산/분양 템플릿은 아이콘 사용을 지양하고 가상 요소로 최대한 구현하여, 색상과 크기를 자유롭게 수정할 수 있도록 사용 편의성을 높였습니다.
-                                    </span>
-                                    <p class="project-tag">
-                                        <span>#실무프로젝트</span>
-                                        <span>#분양양템플릿</span>
-                                        <span>#적응형</span>
-                                        <span>#BOS솔루션기반</span>
-                                        <span>#퍼블리싱 100%</span>
-                                    </p>
-                                </div>
-                            </a>
-                        </li> -->
-                        <!-- butcher -->
-                        <!-- <li class="project-item">
-                            <a href="https://choi-ye-seon.github.io/butcher/" target="_blank" class="link-project"
-                                data-career=".butcher">
-                                <div class="info-box">
-                                    <span class="project-name">BUTCHER</span>
-                                    <span class="desc">
-                                        과도한 동적 요소와 복잡한 콘텐츠 배치로 인한 사용자 경험 저하 문제를 개선하고, 브랜드
-                                        아이덴티티를 효과적으로 전달하는 데 집중했습니다.
-                                    </span>
-                                    <p class="project-tag">
-                                        <span>#개인프로젝트</span>
-                                        <span>#정육프랜차이즈</span>
-                                        <span>#반응형</span>
-                                        <span>#퍼블리싱 100%</span>
-                                        <span>#바닐라JS</span>
-                                    </p>
-                                </div>
-                            </a>
-                        </li> -->
-                        <!-- bos솔루션 -->
-                        <!-- <li class="project-item">
-                            <a href="https://choi-ye-seon.github.io/bos/" target="_blank" class="link-project"
-                                data-career=".bos">
-                                <div class="info-box">
-                                    <span class="project-name">BOS Solution</span>
-                                    <span class="desc">
-                                        리뉴얼 초기 버전에서 미흡했던 브랜드 가치를 강화하고, 적응형 웹의 한계를 극복하기 위해 반응형 웹으로 재구축했습니다.
-                                    </span>
-                                    <p class="project-tag">
-                                        <span>#개인프로젝트</span>
-                                        <span>#반응형</span>
-                                        <span>#메인리뉴얼</span>
-                                        <span>#기획 100%</span>
-                                        <span>#퍼블리싱 100%</span>
-                                    </p>
-                                </div>
-                            </a>
-                        </li> -->
-                    </ul>
                     <a href="" class="btn--primary">모든 프로젝트 더보기<span class="material-symbols-outlined">arrow_right_alt</span></a>
                 </div>
                 <!-- // 실무 프로젝트 -->
@@ -912,6 +790,7 @@
             </div>
         </section>
         <!-- // Project -->
+
 
         <!-- Contact -->
         <section class="sc-contact" id="contact">

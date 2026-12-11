@@ -27,9 +27,7 @@ $(document).ready(function () {
 
 
   // All Works Slider
-  // gsap.set(".sc-all-works .all-works-slider", {"--overlay-opacity": 0});
   gsap.set(".sc-all-works .inner",{autoAlpha:0});
-  // gsap.set(".sc-all-works .inner > *",{autoAlpha:0});
   gsap.set(".sc-all-works .all-works-slider .slide-container .slide-box:first-child", {xPercent:-10});
   gsap.set(".sc-all-works .all-works-slider .slide-container .slide-box:nth-child(2)", {xPercent:6});
   gsap.set(".sc-all-works .all-works-slider .slide-container .slide-box:nth-child(3)", {xPercent:-14});
@@ -61,70 +59,84 @@ $(document).ready(function () {
 
     }
   });
-        // 카운팅 스크립트
-        function countAnimation(){
-            if(!section) return;
-            section.querySelectorAll('.count').forEach(function(el){
-                const value = el.dataset.number;
-                if(!value) return;
-
-                el.innerHTML = '';
-
-                [...value].forEach(function(char){
-                    if(!/[0-9]/.test(char)){
-                        const symbol = document.createElement('span');
-                        symbol.className = 'symbol';
-                        symbol.textContent = char;
-                        el.appendChild(symbol);
-                        return;
-                    }
-
-                    const digit = document.createElement('span');
-                    digit.className = 'digit';
-
-                    const list = document.createElement('span');
-                    list.className = 'digit_list';
-
-                    for(let i = 0; i < 20; i++){
-                        const number = document.createElement('i');
-                        number.textContent = i % 10;
-                        list.appendChild(number);
-                    }
-
-                    digit.appendChild(list);
-                    el.appendChild(digit);
-
-                    requestAnimationFrame(function(){
-                        requestAnimationFrame(function(){
-                            list.style.transform = 'translateY(-' + (10 + Number(char)) + 'em)';
-                        });
-                    });
-                });
-            });
-        }
+  // 카운팅 스크립트
+  function countAnimation(){
+      if(!section) return;
+      section.querySelectorAll('.count').forEach(function(el){
+          const value = el.dataset.number;
+          if(!value) return;
+          el.innerHTML = '';
+          [...value].forEach(function(char){
+              if(!/[0-9]/.test(char)){
+                  const symbol = document.createElement('span');
+                  symbol.className = 'symbol';
+                  symbol.textContent = char;
+                  el.appendChild(symbol);
+                  return;
+              }
+              const digit = document.createElement('span');
+              digit.className = 'digit';
+              const list = document.createElement('span');
+              list.className = 'digit_list';
+              for(let i = 0; i < 20; i++){
+                  const number = document.createElement('i');
+                  number.textContent = i % 10;
+                  list.appendChild(number);
+              }
+              digit.appendChild(list);
+              el.appendChild(digit);
+              requestAnimationFrame(function(){
+                  requestAnimationFrame(function(){
+                      list.style.transform = 'translateY(-' + (10 + Number(char)) + 'em)';
+                  });
+              });
+          });
+      });
+  }
 
 
 
 
   // Latest Works (최근 프로젝트)
-  const latestWorksEls = document.querySelectorAll('.sc-works .latest-works .project-item');
+  // const latestWorksEls = document.querySelectorAll('.sc-works .latest-works .project-item');
 
-  latestWorksEls.forEach(function (latestWorks, index) {
-    const latest = gsap.timeline({
-      scrollTrigger: {
-        trigger: latestWorks,
-        start: '0% 0%',
-        end: '100% 0%',
-        scrub: 1
-        // markers:true
-      }
+  // latestWorksEls.forEach(function (latestWorks, index) {
+  //   const latest = gsap.timeline({
+  //     scrollTrigger: {
+  //       trigger: latestWorks,
+  //       start: '0% 0%',
+  //       end: '100% 0%',
+  //       scrub: 1
+  //       // markers:true
+  //     }
+  //   });
+
+  //   latest
+  //   .to(latestWorks, {scale: 0.8}, '<')
+  //   .to(latestWorks, {filter: 'blur(5px)'}, '<+=.3');
+  // });
+
+
+
+  // 썸네일 시퀀스
+const $imgs = $('.sc-works .latest-works .project-item .thumb-box.sequence img');
+const delay = 1800;
+
+// 초기 실행
+$imgs.each(function(i, el){
+    setTimeout(function(){
+        $(el).addClass('active').siblings().removeClass('active');
+    }, i * delay);
+});
+
+// 반복 실행
+setInterval(function(){
+    $imgs.each(function(i, el){
+        setTimeout(function(){
+            $(el).addClass('active').siblings().removeClass('active');
+        }, i * delay);
     });
-
-    latest
-    .to(latestWorks, {scale: 0.8}, '<')
-    .to(latestWorks, {filter: 'blur(5px)'}, '<+=.3');
-  });
-
+}, $imgs.length * delay); 
 
 
   // Career-Project (실무 프로젝트)

@@ -160,17 +160,34 @@
     gap: 24px;
     font-family: $akiraexpanded;
           background-color:rgba(0,0,0,0.8);
-
+    @include tablet {
+      gap: 16px;
+    }
+    @include mobile-m {
+      gap: 10px;
+    }
 
     h2{
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      font-size: 50px;
+      font-size: 2.941rem;
       line-height: 1.2;
+      @include tablet {
+        font-size: 2.353rem;
+      }
+      @include mobile-m {
+        font-size: 2.125rem;
+      }
       strong{
-        font-size: 80px;
+        font-size: 4.706rem;
+        @include tablet {
+          font-size: 3.529rem;
+        }
+          @include mobile-m {
+        font-size: 3rem;
+      }
         .count{
             display: inline-flex;
     height: 1em;
@@ -201,14 +218,21 @@
       flex-direction: column;
       align-items: center;
       gap: 8px;
-      font-size: 20px;
+      font-size: 1.176rem;
       white-space: pre-line;
+      word-break: keep-all;
       text-align: center;
+      @include mobile-m {
+        font-size: 1rem;
+      }
       .ko{
-        font-size: 17px;
+        font-size: 1rem;
         color: #ffff;
         font-weight: 500;
         font-family: 'PretendardVariable';
+        @include mobile-m {
+          font-size: 0.938rem;
+        }
       }
     }
   }
@@ -231,6 +255,9 @@
       .slide-box {
         display: flex;
         gap: 20px;
+        @include mobile-m {
+          gap: 14px;
+        }
       &.reverse {
         justify-content: flex-end;
       }
@@ -239,6 +266,15 @@
           max-width: 500px;
           width: 100%;
           aspect-ratio: 500 / 260;
+          @include tablet {
+            max-width: 450px;
+          }
+          @include mobile-l {
+            max-width: 380px;
+          }
+          @include mobile-m {
+            max-width: 310px;
+          }
           img{
             width: 100%;
             height: 100%;
@@ -252,39 +288,39 @@
 
 /* Works */
 .sc-works {
-  padding-top: 11.7647rem;
+  padding-top: 5.882rem;
+
+  // .sticky-container{
+  //   height: 600vh;
+  // }
   .group-title {
     display: flex;
     flex-direction: column;
     align-items: center;
     width: 100%;
+    font-family: $akiraexpanded;
+    padding-bottom: 4.1176rem;
+    font-size: 2.9412rem;
+    font-weight: 500;
+    @include tablet {
+      padding-bottom:2rem;
+    }
+    @include mobile-m {
+      font-size: 2.25rem;
+    }
+
     &::before {
       content: '';
       width: 1px;
       height: 170px;
+      margin-bottom: 2.9412rem;
       background-color: $color-white;
+      @include tablet {
+      margin-bottom: 2.9412rem;
+    }
     }
   }
-  .title-box {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    font-family: $akiraexpanded;
-    padding: 2.9412rem 0 4.1176rem;
-    h2 {
-      font-size: 2.9412rem;
-      font-weight: 500;
-      @include mobile-m {
-        font-size: 2.25rem;
-      }
-    }
-    .period {
-      font-size: 1.1765rem;
-      @include mobile-m {
-        font-size: 1rem;
-      }
-    }
-  }
+
   .project-list{
     width: 100%;
   }
@@ -294,7 +330,7 @@
     align-items: center;
     gap: 5px 1.1765rem;
     font-size: 0.8824rem;
-    padding-bottom: 2.2rem;
+    // padding-bottom: 2.2rem;
     color: rgba(255, 255, 255, 0.5);
     @include mobile-m {
       font-size: 14px;
@@ -305,39 +341,45 @@
   }
   .project-name {
     font-family: $akiraexpanded;
-    font-size: 2.9412rem;
+    font-size: 1.647rem;
     line-height: 1;
     text-transform: uppercase;
-    padding-bottom: 2.3529rem;
+    padding-bottom: 0.824rem;
     text-align: center;
+    @include pc {
+     font-size: 1.176rem;
+    }
     @include mobile-l {
-      font-size: 6.52vw;
+      // font-size: 6.52vw;
     }
     @include mobile-m {
-      font-size: 7.92vw;
+      // font-size: 7.92vw;
     }
     @include mobile-s {
-      font-size: 1.25rem;
+      // font-size: 1.25rem;
     }
   }
   /* marquee*/
   .works-marquee {
-    padding: 5.88rem 0;
+    width: 100%;
+    padding-top: 5.88rem;
     overflow: hidden;
   }
   .marquee-wrapper {
     display: flex;
+    align-items: center;
     position: relative;
-    width: 100%;
+    width: max-content;
+    animation: marquee 50s infinite linear;
+    // animation-direction: reverse;
+    animation-delay: 0;
   }
   .marquee-block {
     display: flex;
     align-items: center;
-    min-width: 100%;
+    // min-width: 100%;
     flex-shrink: 0;
-    animation: marquee 50s infinite linear;
-    animation-direction: reverse;
-    animation-delay: 0;
+
   }
   .marquee-text {
     display: flex;
@@ -369,10 +411,10 @@
   }
   @keyframes marquee {
     0% {
-      transform: translateX(0);
+      transform: translateX(-6671.2px);
     }
     100% {
-      transform: translateX(-100%);
+      transform: translateX(0);
     }
   }
 }
@@ -381,36 +423,98 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+  @include tablet {
+    position:sticky;
+    top:0;
+    height: 100vh;
+  }
+  
+    
+    .project-list{
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 100px 40px;
+      flex: 1;
+      width: 100%;
+      // padding-top: 60px;
+      @include pc {
+        gap: 80px 28px;
+      }
+      @include desktop {
+        grid-template-columns: repeat(1, 1fr);
+      }
+      @include tablet {
+        display: flex;
+      }
+    }
+
+  
 }
 .sc-works .latest-works .project-item {
-  position: sticky;
-  border-radius: 25px;
-  height: 85vh;
-  top: 40px;
-  margin-bottom: 40px;
+  // position: sticky;
+  // top: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 2.118rem;
   overflow: hidden;
-  &::before {
-    position: absolute;
-    content: '';
-    top: 0;
-    left: 0;
+  transition: opacity 0.3s;
+  @include pc {
+    gap: 1.647rem;
+  }
+  @include tablet {
+    flex-shrink: 0;
+    max-width: 800px;
     width: 100%;
-    height: 100%;
-    background-color: rgba(0, 0, 0, 0.7);
-    z-index: 1;
+  }
+
+  // &::before {
+  //   position: absolute;
+  //   content: '';
+  //   top: 0;
+  //   left: 0;
+  //   width: 100%;
+  //   height: 100%;
+  //   background-color: rgba(0, 0, 0, 0.7);
+  //   z-index: 3;
+  // }
+  .thumb-box{ 
+    position: relative;
+    width: 100%;
+    aspect-ratio:1440 / 705;
+    border-radius: 20px;
+    overflow: hidden;
+    @include pc {
+      border-radius: 10px;
+    }
+    &.sequence img{
+      position: absolute;
+      z-index: 1;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      opacity: 0;
+      transition: opacity 0.5s ease-in-out;
+      &.active {
+        z-index: 2;
+        opacity: 1;
+      }
+    }
   }
   .info-box {
     display: flex;
-    position: absolute;
+    // position: absolute;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    padding: 0 4rem;
-    z-index: 2;
+    align-items: flex-start;
+    // justify-content: center;
+    // top: 0;
+    // left: 0;
+    // width: 100%;
+    // height: 100%;
+    // padding: 0 4rem;
+    // z-index: 4;
     @include mobile-l {
       padding: 0 2rem;
     }
@@ -418,10 +522,12 @@
   .project-desc {
     padding-bottom: 1.1765rem;
     font-size: 1.1176rem;
-    text-align: center;
+    // text-align: center;
     word-break: keep-all;
-    @include mobile-l {
+    white-space:pre-line;
+    @include pc {
       font-size: 1rem;
+      padding-bottom: 1rem;
     }
     @include mobile-m {
       font-size: 15px;
@@ -487,10 +593,10 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding-top: 5.8824rem;
+  padding-top: 11.765rem;
   .project-list {
     border-top: 1px solid rgba(255, 255, 255, 0.5);
-    padding-bottom: 4.1176rem;
+    // padding-bottom: 4.1176rem;
     counter-reset: number;
   }
   .project-item {
