@@ -116,11 +116,11 @@ $(document).ready(function () {
   //   .to(latestWorks, {filter: 'blur(5px)'}, '<+=.3');
   // });
 
-
+  
 
   // 썸네일 시퀀스
-const $imgs = $('.sc-works .latest-works .project-item .thumb-box.sequence img');
-const delay = 1800;
+const $imgs = $('.sc-works .latest-work .full-thumb.sequence img');
+const delay = 1000;
 
 // 초기 실행
 $imgs.each(function(i, el){
