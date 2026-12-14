@@ -174,8 +174,6 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      font-size: 2.941rem;
-      line-height: 1.2;
       @include tablet {
         font-size: 2.353rem;
       }
@@ -226,15 +224,6 @@
       text-align: center;
       @include mobile-m {
         font-size: 1rem;
-      }
-      .ko {
-        font-size: 1rem;
-        color: #ffff;
-        font-weight: 500;
-        font-family: 'PretendardVariable';
-        @include mobile-m {
-          font-size: 0.938rem;
-        }
       }
     }
   }
@@ -295,33 +284,6 @@
   // .sticky-container{
   //   height: 600vh;
   // }
-  .group-title {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 100%;
-    font-family: $akiraexpanded;
-    padding-bottom: 4.1176rem;
-    font-size: 2.9412rem;
-    font-weight: 500;
-    @include tablet {
-      padding-bottom: 2rem;
-    }
-    @include mobile-m {
-      font-size: 2.25rem;
-    }
-
-    &::before {
-      content: '';
-      width: 1px;
-      height: 170px;
-      margin-bottom: 2.9412rem;
-      background-color: $color-white;
-      @include tablet {
-        margin-bottom: 2.9412rem;
-      }
-    }
-  }
 
   .project-list {
     width: 100%;
@@ -342,11 +304,14 @@
     }
   }
   .project-name {
-    font-family: $akiraexpanded;
+    // font-family: $akiraexpanded;
+      font-family:'GMarketSans';
+
     font-size: 1.647rem;
+    font-weight: 700;
     line-height: 1;
     text-transform: uppercase;
-    padding-bottom: 0.824rem;
+    // padding-bottom: 0.824rem;
     text-align: center;
     @include pc {
       font-size: 1.176rem;
@@ -607,7 +572,7 @@
   .link-project {
     position: relative;
     display: block;
-    padding: 82px 30px 94px 130px;
+    padding: 48px 30px;
     counter-increment: number;
     transition: padding 0.3s;
     @include mobile-l {
@@ -629,40 +594,40 @@
         padding-left: 0rem;
       }
     }
-    &::before {
-      position: absolute;
-      content: '(0' counter(number) ')';
-      top: 95px;
-      left: 50px;
-      transition: left 0.3s;
-      @include mobile-l {
-        left: 35px;
-        top: 92px;
-      }
-      @include mobile-m {
-        left: 0;
-        top: 50px;
-        font-size: 14px;
-      }
-    }
-    &:hover::before {
-      left: 35px;
-      @include mobile-l {
-        left: 35px;
-      }
-      @include mobile-m {
-        left: 0;
-      }
-    }
+    // &::before {
+    //   position: absolute;
+    //   content: '(0' counter(number) ')';
+    //   top: 95px;
+    //   left: 50px;
+    //   transition: left 0.3s;
+    //   @include mobile-l {
+    //     left: 35px;
+    //     top: 92px;
+    //   }
+    //   @include mobile-m {
+    //     left: 0;
+    //     top: 50px;
+    //     font-size: 14px;
+    //   }
+    // }
+    // &:hover::before {
+    //   left: 35px;
+    //   @include mobile-l {
+    //     left: 35px;
+    //   }
+    //   @include mobile-m {
+    //     left: 0;
+    //   }
+    // }
   }
   .info-box {
     display: flex;
     flex-direction: column;
     word-break: keep-all;
   }
-  .project-name {
-    text-align: left;
-  }
+  // .project-name {
+  //   text-align: left;
+  // }
   .desc {
     padding-bottom: 1rem;
     @include mobile-m {
