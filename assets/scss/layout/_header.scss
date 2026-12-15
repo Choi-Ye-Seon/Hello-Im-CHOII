@@ -10,14 +10,13 @@
   left: 0;
   width: 100%;
   height: $header-height;
-  padding: 0 4rem;
+  padding: 0 3rem;
   z-index: 10;
   @include desktop {
-    padding: 0 3rem;
-  }
-
-  @include mobile-l {
     padding: 0 2rem;
+  }
+  @include mobile-l {
+    padding: 0 20px;
   }
   
   h1 {
@@ -31,9 +30,9 @@
     }
     .menu-list {
       display: flex;
-      gap: 84px;
+      gap: 50px;
       @include tablet {
-        gap: 60px;
+        gap: 26px;
       }
     
       .menu-item {
@@ -61,15 +60,11 @@
             font-size: 16px;
             transform: rotate(90deg) translateY(2px);
             transition: opacity 0.3s, visibility 0.3s;
-            @include tablet {
-              
-            }
           }
           &:hover > span.material-symbols-outlined {
             opacity: 1;
             visibility: visible;
           }
-
           svg {
             flex-shrink: 0;
             width: 16px;
@@ -96,8 +91,6 @@
             @include tablet {
               font-size: 12px;
             }
-            
-            
           }
         }
       }

@@ -1,5 +1,14 @@
-  $(document).ready(function () {
-  
+$(document).ready(function () {
+    // lenis 스크롤
+    const lenis = new Lenis();
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add((time) => {
+      lenis.raf(time * 1000);
+    });
+
+    gsap.ticker.lagSmoothing(0);
+
+
     // cursor pointer
     let mediaQuery = window.matchMedia('(min-width: 768px)');
 
@@ -102,14 +111,4 @@
       const navLink = $(this).data('target');
       lenis.scrollTo(navLink);
     });
-
-    // 서브메뉴 open/close
-    $('#pc_menu .menu-item').hover(
-      function () {
-        $(this).find('.sub-menu').fadeIn();
-      },
-      function () {  
-        $(this).find('.sub-menu').fadeOut();
-      }
-    );
-  });
+});
