@@ -11,30 +11,31 @@
     justify-content: space-between;
     align-items: center;
     gap: 14px;
-    padding: 1.5rem 4rem;
-    @include mobile-l {
+    padding: 1.5rem 3rem;
+    @include desktop {
       padding: 1.5rem 2rem;
     }
-    @include mobile-m {
+    @include mobile-l {
       flex-direction: column;
+      gap: 10px;
+      padding: 1.5rem 20px;
     }
+
   }
   .creator {
     font-size: 1rem;
     font-family: $akiraexpanded;
-    @include mobile-l {
-      // font-size: 6.52vw;
-    }
-    @include mobile-s {
-      // font-size: 1.25rem;
-    }
   }
   .footer-menu {
     position: relative;
     display: flex;
-    flex-direction: column;
-    align-items: flex-end;
+    flex-direction:row-reverse;
+    align-items:center;
     gap: 14px;
+    @include mobile-l {
+      flex-direction: column;
+      gap: 10px;
+    }
     @include mobile-m {
       align-items: center;
     }
